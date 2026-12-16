@@ -11,7 +11,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title="AgriConnect API",
     description="Agricultural marketplace and smart logistics platform",
-    version="0.1.0",
+    version="1.0.1",
     lifespan=lifespan,
 )
 app.include_router(api_router, prefix="/api/v1")
