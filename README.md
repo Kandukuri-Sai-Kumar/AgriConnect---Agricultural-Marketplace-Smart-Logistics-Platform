@@ -1,0 +1,2 @@
+# AgriConnect---Agricultural-Marketplace-Smart-Logistics-Platform
+An agricultural marketplace and smart logistics platform designed to connect farmers, buyers, and transporters. Enables farmers to discover market opportunities, compare mandi prices, sell crops directly to buyers, and arrange transportation through an integrated logistics network. Built with Python, FastAPI, SQLAlchemy, MySQL, and Redis.
